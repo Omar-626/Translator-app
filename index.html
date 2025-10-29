@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/translate.png"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Translator app</title>
+</head>
+<body class="flex justify-center items-center min-h-screen bg-linear-to-br from-neutral-900 via-neutral-800 to-neutral-950">
+    
+    <div class="w-9/10 bg-zinc-900 text-gray-100 rounded-lg p-7.5 max-[900px]:max-w-3xl max-[900px]:w-full max-[900px]:mx-4 max-[900px]:p-4 max-[900px]:self-start">
+        <div class="wrapper border border-neutral-400 rounded-sm max-[900px]:flex max-[900px]:flex-col max-[900px]:gap-4">
+            <div class="text-input flex border-b border-b-neutral-500 max-[900px]:flex-col">
+                <textarea name="" id="fromText" class="from-text border-none placeholder-gray-400 outline-none px-2.5 py-4 resize-none text-xl rounded-b-sm h-60 w-full max-[900px]:h-40 max-[900px]:text-lg max-[900px]:px-3 max-[900px]:py-3" placeholder="Enter text"></textarea>
+                <textarea name="" id="toText" class="to-text rounded-none border-l border-l-neutral-500 placeholder-gray-400 outline-none px-2.5 py-4 resize-none text-xl rounded-b-sm h-60 w-full max-[900px]:h-40 max-[900px]:text-lg max-[900px]:px-3 max-[900px]:py-3" placeholder="Translation" disabled readonly></textarea>
+            </div>
+            <ul class="controls px-2.5 py-4 max-[900px]:flex-col max-[900px]:gap-3">
+                <li class="row from max-[900px]:w-full max-[900px]:justify-between">
+                    <div class="icons mr-5 max-[900px]:space-x-3 max-[900px]:mr-0 max-[900px]:ml-2.5">
+                        <i class="fa-solid fa-volume-high max-[900px]:text-lg"></i>
+                        <i class="fa-solid fa-copy max-[900px]:text-lg"></i>
+                    </div>
+                    <select name="" id="" class="border p-3 rounded-sm text-lg max-[900px]:p-1 max-[900px]:text-lg"></select>
+                </li>
+                <li id="exchangeBtn" class="exchange cursor-pointer text-xl max-[900px]:mx-auto max-[900px]:my-0 max-[900px]:text-xl"><i class="fa-solid fa-arrow-right-arrow-left"></i></li>
+                <li class="row to max-[900px]:w-full max-[900px]:justify-between">
+                    <select name="" id="" class="border p-3 rounded-sm text-lg max-[900px]:p-1 max-[900px]:text-lg"></select>                    
+                    <div class="icons ml-5 max-[900px]:space-x-3 max-[900px]:mr-0 max-[900px]:ml-5">
+                        <i class="fa-solid fa-volume-high max-[900px]:text-lg"></i>
+                        <i class="fa-solid fa-copy max-[900px]:text-lg"></i>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+
+    <script src="countries.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

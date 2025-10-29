@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+
+.to-text {
+    background-color: #1c1c21;
+}
+
+option {
+    color: black;
+    background-color: oklch(96.7% 0.003 264.542);
+}
+
+.icons i {
+    width: 50px;
+    color: #9f9f9fc5;
+    font-size: 18px;
+}
+
+.controls, li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
